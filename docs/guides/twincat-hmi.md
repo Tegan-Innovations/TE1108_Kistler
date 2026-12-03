@@ -5,4 +5,4 @@
 3. Use the approved deployment package or publish procedure for that IPC. Record the package filename, version and SHA-256 in the release record.
 4. Open the station HMI and verify live PLC status, command behavior, alarms and access with the corresponding roles. Record results in the commissioning checklist.
 
-The supplied HMI archive requires review before it can serve as the deployment package. See [release evidence](../releases/release-evidence.md).
+The maXYmos settings backup is tracked in the [release evidence](../releases/release-evidence.md). Obtain the approved TwinCAT HMI deployment package or publish procedure for the target IPC.
