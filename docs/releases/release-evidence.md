@@ -12,7 +12,8 @@ This inventory records the available evidence and the fields to confirm before i
 | maXYmos settings backup | `Kistler_v1.0.0_hmi.zip`, SHA-256 `f0617b6bef5f0fabf6fbd085a5b979db40d2d437050b3f9ca6ed96d1a9decb89`. The archive contains password history and operational logs and is kept outside Git. Confirm its approved storage location and applicability to the target device. |
 | Design and drawings | [SDS R1](../software-documentation/README.md), [drawing index](../electrical/README.md) |
 | FAT | [FAT report R1](EP3R2-TE1108-Kistler-FAT_R1.pdf). Signed FAT pending. Record the sign-off date and applicable deployed revision when the signed copy is available. |
-| Deployment and ownership | Confirm release date, engineering owners, IPC network settings, HMI endpoint and approved package location. |
+| Reported machine IPC configuration | Ethernet IP `192.168.0.11`, TwinCAT Standard `4026.22.0` and TwinCAT HMI Server `14.13.0`. Confirm the subnet prefix, active HMI and ADS endpoints, and applicability to each tag. |
+| Deployment and ownership | Confirm release date, engineering owners and approved package location. |
 
 ## Archived maXYmos Network Settings
 
