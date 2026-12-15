@@ -4,6 +4,10 @@ Start with the [Kistler station documentation](docs/README.md) for setup, drawin
 
 Industrial automation project for the TE1108 pharmaceutical production machine. The solution is built on Beckhoff TwinCAT and includes custom HMI functionality for user management, reporting, and data visualization.
 
+## [v1.0.0 source release](docs/releases/v1.0.0.md)
+
+The PLC integrates Kistler maXYmos NC, nest indexing and process coordination. See the release record for build results and pending FAT evidence. The tracked `_Boot` files predate this version.
+
 ## Overview
 
 - `TE1108_Kistler` is a TwinCAT solution containing both HMI and PLC components.

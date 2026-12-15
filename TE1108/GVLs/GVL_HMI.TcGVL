@@ -88,7 +88,7 @@ VAR_GLOBAL CONSTANT
 //                         SYSTEM INFO 
 // =================================================================
 
-	sSoftwareVersion					: STRING := ' v1.0.0-rc.4 ';
+	sSoftwareVersion					: STRING := ' v1.0.0 ';
 	sSoftwareDate						: STRING := '05/10/2026';
 	sTC3Version							: STRING := ' v3.1.4026.22, Runtime v3.1.4026.22 ';
 	sHMIVersion							: STRING := ' 14.13';
