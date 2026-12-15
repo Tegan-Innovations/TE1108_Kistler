@@ -1,5 +1,7 @@
 # TE1108_Kistler
 
+Start with the [Kistler station documentation](docs/README.md) for setup, drawings, manuals and release evidence.
+
 Industrial automation project for the TE1108 pharmaceutical production machine. The solution is built on Beckhoff TwinCAT and includes custom HMI functionality for user management, reporting, and data visualization.
 
 ## Overview
