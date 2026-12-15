@@ -88,13 +88,13 @@ VAR_GLOBAL CONSTANT
 //                         SYSTEM INFO 
 // =================================================================
 
-	sSoftwareVersion					: STRING := ' v1.0.0-rc.2 ';
+	sSoftwareVersion					: STRING := ' v1.0.0-rc.4 ';
 	sSoftwareDate						: STRING := '05/10/2026';
 	sTC3Version							: STRING := ' v3.1.4026.22, Runtime v3.1.4026.22 ';
 	sHMIVersion							: STRING := ' 14.13';
 	sSystemName							: STRING := ' Kistler Machine ';
 	sProjectID							: STRING := ' TE 1108' ;
-	sAplication                     	: STRING := ' v1.0.0-rc.3';
+	sAplication                     	: STRING := ' v1.0.0-rc.4';
 	sHMIServer                			: STRING := ' 14.13 ';
 
 END_VAR
