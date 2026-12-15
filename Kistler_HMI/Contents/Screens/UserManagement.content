@@ -620,6 +620,11 @@ void) = null
   },
   {
     "accessright": "operate",
+    "group": "Tech",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
     "group": "Operator",
     "permission": "Deny"
   }
@@ -708,6 +713,11 @@ void) = null
   {
     "accessright": "operate",
     "group": "Engineer",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
+    "group": "Tech",
     "permission": "Deny"
   },
   {
@@ -804,6 +814,11 @@ void) = null
   },
   {
     "accessright": "operate",
+    "group": "Tech",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
     "group": "Operator",
     "permission": "Deny"
   }
@@ -892,6 +907,11 @@ void) = null
   {
     "accessright": "operate",
     "group": "Engineer",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
+    "group": "Tech",
     "permission": "Deny"
   },
   {
@@ -988,6 +1008,11 @@ void) = null
   },
   {
     "accessright": "operate",
+    "group": "Tech",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
     "group": "Operator",
     "permission": "Deny"
   }
@@ -1076,6 +1101,11 @@ void) = null
   {
     "accessright": "operate",
     "group": "Engineer",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
+    "group": "Tech",
     "permission": "Deny"
   },
   {

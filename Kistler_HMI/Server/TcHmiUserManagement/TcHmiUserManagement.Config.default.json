@@ -12,50 +12,34 @@
         "Admin": {
             "ALGORITHM": 1,
             "ENABLED": true,
-            "LAST_PASSWORD_CHANGE": "2026-08-17T08:20:19.8083316Z",
-            "PASSWORD": "18676af24fc5d29aaf93c438b3854a0530b16e1669024a1c7a77ba9879ad76c5beb96bd643429d9121a4377595074022bca947ba429ea992137c5b7f8cd60fcd",
-            "SALT": "3F+mYJIZ9hXS9alNmqfT8+fnwvuM1HXdFIopZ5wNak/+O+JrHzac83w0pr2B1rfaykYkpBIeTdN6LhFORZLiVw==",
+            "LAST_PASSWORD_CHANGE": "2026-12-15T17:59:14.160Z",
+            "PASSWORD": "3fc75532bdbb4d6856543267f2512089bf4cb53c1882badec7346623248678b94e9170763e3d972326db6dc9199d59055ff7f014933ada53a9dd14ba908225af",
+            "SALT": "fr5yaufG9PMyJ6K/7e2g+ZYbQcqZw+TQT3OhsyD+Av0UE6Tze6SoB95hP+geF6Bc3E3N3y6NOPVgWzrjlu27Qw==",
             "TWO_FACTOR_AUTHENTICATION_ENABLED": false
         },
         "Engineer": {
             "ALGORITHM": 1,
             "ENABLED": true,
-            "LAST_PASSWORD_CHANGE": "2026-10-01T07:53:52.4680989Z",
-            "PASSWORD": "148792d4c202f285ee50416f8108991490875fc2959b2a03dc05d40120d81f3d8653c8d53f52b955692d12dec07334d053f84fc9c07b4e127064c55145042ef3",
-            "SALT": "yVPxrxTXY9S3ZRlF/056RD8oZvX0qI5XZd252P82po3o/Pd8HlXaUsHtmp74ucZxldLDi/d+nWcdYccV8QXSWA==",
+            "LAST_PASSWORD_CHANGE": "2026-12-15T17:59:14.160Z",
+            "PASSWORD": "0a1286e6365c8b2a9c3d39fff0e7e0077ea8ae52b7c6f10ec0475aaa2dd776dc299fea07f26c4fefcbdd5b80a2c31a05eedce8ff196201e0392a98ffafeaddc1",
+            "SALT": "5olR2Z3lnMI7WDSzk1zCgTqPnHbqoCfKETKIenuEbRONSIQvNksQyHpnlR8ItPZ6nyP41YRZNUBXjjFPmEhgkA==",
             "TWO_FACTOR_AUTHENTICATION_ENABLED": false
         },
         "Operator": {
             "ALGORITHM": 1,
             "ENABLED": true,
-            "LAST_PASSWORD_CHANGE": "2026-08-17T08:20:48.7856891Z",
-            "PASSWORD": "c68d1b6be17f910dc9d59bde80865621eef88766308e0d03dc0e94657307179da014603e95da512cf8a5c255d2215f8360345b9005445520a87b4b79062d9bba",
-            "SALT": "Qt2uQk2VLhEZxonVqwzWIpnrIkrcx7BmQctdOJtEPYY0OiQPk9HbWjJXwmn1IxrvFnZaGOTV7f32poLOYdO/Qg==",
-            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
-        },
-        "Renan": {
-            "ALGORITHM": 1,
-            "ENABLED": true,
-            "LAST_PASSWORD_CHANGE": "2026-08-17T15:53:00.2924321Z",
-            "PASSWORD": "16f045141377794fe2f4bb16a605efd9d09549229947bd4d90a26c8ce4f49e77b474000d4fc12ab4f19e23c0e55e94e45f589a61dc1320cca1585813b641f062",
-            "SALT": "2Xtx26NtFI2ZJxpD0jTkF/XiROwAsEfhCl1s7/EYnEI6MCuFJyVbEEKk74srTZWebCARWZ2vLx/VfYwEINvFrA==",
-            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
-        },
-        "Thays": {
-            "ALGORITHM": 1,
-            "ENABLED": true,
-            "LAST_PASSWORD_CHANGE": "2026-08-17T08:19:36.911927Z",
-            "PASSWORD": "fbf21e6d5ae8fda1951640632002c50f11d7ee32f7a1b46e65c35b9daab48c52b7110562fd490441eb6c5de529aec68405226dbcce51ae184fe38bd09e1710c7",
-            "SALT": "EpMzQUeWXTKvtijGeLTmvD4ARinZU0SXhT0ZzmVgZ57Ev0bfhpqBXIHydqROYMB5cJpwL0zZTykKUKJZBuWbzg==",
+            "LAST_PASSWORD_CHANGE": "2026-12-15T17:59:14.161Z",
+            "PASSWORD": "73f44db5b107188158769500661fa8a7e4d805658225036ec960b0a9a31b877b7a3d56860f548d4d3f5e914ee2d605e5703dd494cce19fb8e605207c9a9b6c3c",
+            "SALT": "mCLzSnssYBqI13TnFFWowHztOa7U4y484gWme/LfvoWb5TxFrLFggEGwwLBSEJsTsFvQ5jvPc8adPHd/6uDOTg==",
             "TWO_FACTOR_AUTHENTICATION_ENABLED": false
         },
         "__SystemAdministrator": {
             "ALGORITHM": 1,
             "ENABLED": true,
-            "LAST_PASSWORD_CHANGE": "2026-05-25T13:43:26.2952312Z",
-            "PASSWORD": "bfc2aae2550260e5c0ae9b6e9827e5251dae9b54355c8c9a90b6f5549bcb6b0853ea58ed23d0d0c9e70bd0c505233ef2de91dea5d90a2a1b1d2c51dc881c529c",
+            "LAST_PASSWORD_CHANGE": "2026-12-15T17:59:14.158Z",
+            "PASSWORD": "a48a9c2d20465a6d124b8727903b718b85a20eb7a1fd81a9626cc267e63b1abc5c92fd981e611a971c1535e3d4da6872f7a6da910f3bd4987e78b6d9fc7d50b3",
             "PASSWORD_HISTORY": [],
-            "SALT": "CnnoAVBrtbj3ohtsrHoVj6wvaCd+Nrj+godSqmAFssWTHxQo2gsI8YDwE8Uy23R6CVYHC26lkvnKAxaHlvR0Ng==",
+            "SALT": "/GxISB/yIJiU/NRzQAvw+Zv+PCaeS0PXuk5Lr0GOUq+K9iy6bAtDdSFbO42a34fcI3hFCQa2X8v62k6KwAyM9g==",
             "SECRET": {
                 "algorithm": 0,
                 "configuration": 0,
@@ -92,6 +76,14 @@
                 "iv": "",
                 "value": ""
             },
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "Tech": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-12-15T17:59:14.160Z",
+            "PASSWORD": "c3b40c6616dc898bcc87d997ed40c4553ed8b83151f1cbf7f9734acda6908fa2409996afe05b4a5c6a8872f7db0401528d1ab84eee3e23a94e8a9f3a278806b7",
+            "SALT": "ir6Nxt3KRbPQK5rZcwOVm1+Bi2ndHCfwTg98EYQlLqdxJz3hGGxMQ2vKHyrBsChTQf2rQxpwKcqdap2RePYdbQ==",
             "TWO_FACTOR_AUTHENTICATION_ENABLED": false
         }
     }

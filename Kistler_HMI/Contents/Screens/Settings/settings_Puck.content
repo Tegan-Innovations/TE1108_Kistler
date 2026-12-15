@@ -53,6 +53,11 @@
   },
   {
     "accessright": "operate",
+    "group": "Tech",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
     "group": "Operator",
     "permission": "Allow"
   },
@@ -65,6 +70,11 @@
     "accessright": "observe",
     "group": "Engineer",
     "permission": "Allow"
+  },
+  {
+    "accessright": "observe",
+    "group": "Tech",
+    "permission": "Deny"
   },
   {
     "accessright": "observe",
@@ -120,6 +130,11 @@
   },
   {
     "accessright": "operate",
+    "group": "Tech",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
     "group": "Operator",
     "permission": "Deny"
   },
@@ -132,6 +147,11 @@
     "accessright": "observe",
     "group": "Engineer",
     "permission": "Allow"
+  },
+  {
+    "accessright": "observe",
+    "group": "Tech",
+    "permission": "Deny"
   },
   {
     "accessright": "observe",
@@ -157,6 +177,11 @@
   },
   {
     "accessright": "operate",
+    "group": "Tech",
+    "permission": "Deny"
+  },
+  {
+    "accessright": "operate",
     "group": "Operator",
     "permission": "Deny"
   },
@@ -169,6 +194,11 @@
     "accessright": "observe",
     "group": "Engineer",
     "permission": "Allow"
+  },
+  {
+    "accessright": "observe",
+    "group": "Tech",
+    "permission": "Deny"
   },
   {
     "accessright": "observe",
