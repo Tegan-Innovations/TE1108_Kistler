@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <GVL Name="GVL_MASTER" Id="{051e26cb-59b3-4cfe-9e1f-b522d5330f72}">
+    <Declaration><![CDATA[{attribute 'qualified_only'}
+VAR_GLOBAL
+    // =================================================================================
+    // MACHINE STATUS
+    // =================================================================================
+    stMachineStatus         		  : ST_MachineStatus; // Main machine state and flags structure
+
+    // =================================================================================
+    // HMI COMMANDS & SIGNALS
+    // =================================================================================
+    i_bButtonStart           AT%I*    : BOOL; //  Auto Cycle start button
+    i_bButtonStop            AT%I*    : BOOL; //  cycle stop button
+    i_bButtonReset           AT%I*    : BOOL; //  fault reset button
+    i_bButtonEmergencyStop   AT%I*    : BOOL; //  software E-stop button
+	bUp24VPowerSupplyOk 	 AT%I*    : BOOL;
+	bUs24VPowerSupplyOk      AT%I*    : BOOL;
+    
+    bStartButtonLamp        		  : BOOL; // Physical start button lamp output
+    bResetButtonLamp        		  : BOOL; // Physical reset button lamp output
+    
+    bBlink_1Hz              		  : BOOL; // 1Hz system clock flash bit
+	
+	// =================================================================
+    // FESTO NEST TABLE INSTANCE
+    // =================================================================
+    stNestTable             		  : ST_NestTable;
+	astNestTracking 				  : ARRAY[1..4] OF ST_NestTracking;
+	bStations_Home          		  : BOOL :=TRUE; // Interlock: All station tooling retracted
+	
+	
+	// =================================================================================
+    // EVENT LOG
+    // =================================================================================
+	stStationEvents				: ARRAY[0..4] OF  ST_StationEvents;	// 0: GENERAL
+																	// 1: Kistler
+																	// 2: Nest Table
+																	// 3: Puck Locker
+																	// 4: Reserved
+	astActiveEvents				: ARRAY [0..50] OF ST_ActiveEvents;
+	stEventsAssigment			: ST_EventsAssigmentGeneral;
+	bMachineMessages			: BOOL;
+	sMachineMessage				: STRING(255);
+	
+	sSystemTime					: STRING(255);
+	sSystemDate					: STRING(255);
+	
+	stDiagnostics 				: ST_MachineDiagnostics; // Diagnostics of every alarm PRG_MachineControl may have
+ 
+    // =================================================================================
+    // INTERLOCKS & SAFETY
+    // =================================================================================
+    
+    bAirSupply_Ok          		AT%I*	  : BOOL; // Main air supply pressure switch feedback
+    
+    // =================================================================================
+    // HARDWARE STATUS
+    // =================================================================================
+    bKistlerSystemReady    			  : BOOL := TRUE; // Kistler system global ready feedback
+	
+	 // =================================================================================
+    // PROCESS VARIABLES 
+    // =================================================================================
+	eProcessCycleState 				  : E_ProcessCycle_State;
+	stProcess 						  : ST_Process;
+	bProcessBusy					  : BOOL;
+	
+	stSensors   					  : ST_Sensors;
+	stActuators 					  : ST_Actuators;
+	
+	test 							  :INT;
+	
+	// =================================================================================
+    // PUCK LOCKER 
+    // =================================================================================
+	stPuckLocker 	: ST_PuckLocker;
+	stPuckLockerIO	: ST_PuckLockerIO;
+
+	astNestProcessResult : ARRAY[1..4] OF ST_NestProcessResult;
+	
+	stKistler_Status: INT;
+END_VAR]]></Declaration>
+  </GVL>
+</TcPlcObject>

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <DUT Name="ST_Kistler_CMD" Id="{5d01b955-fdcf-413e-a192-56838b56a525}">
+    <Declaration><![CDATA[TYPE ST_Kistler_CMD :
+STRUCT
+
+		bEnable				: BOOL;
+		bAbort 				: BOOL;
+		bStart				: BOOL;
+		bReset				: BOOL;
+		bManualMode			: BOOL;	
+    	bRunSequence  		: BOOL;
+    	bDriveToHome  		: BOOL;
+		bDriveToRef 		: BOOL; // Command drive to reference position
+		bContinueFromWait 	: BOOL; // Continue sequence after WAIT request
+		bTareY 				: BOOL; // Byte 0.1 - Tare Y
+		
+		bAckAdminGlob 		: BOOL;
+		bAckAdmin     		: BOOL;
+
+END_STRUCT
+END_TYPE
+]]></Declaration>
+  </DUT>
+</TcPlcObject>

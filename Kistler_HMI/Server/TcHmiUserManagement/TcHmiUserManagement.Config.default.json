@@ -1,0 +1,98 @@
+{
+    "ENABLE_TWO_FACTOR_AUTHENTICATION": 0,
+    "EXCLUDE_SYSTEM_ADMINISTRATOR_FROM_LOCKOUT": false,
+    "MAX_INVALID_LOGIN_ATTEMPTS": 0,
+    "PASSWORD_BLACKLIST": "",
+    "PASSWORD_ENABLE_AGING": false,
+    "PASSWORD_FORCE_COMPLEX": 0,
+    "PASSWORD_HISTORY_SIZE": 0,
+    "PASSWORD_MAXIMUM_AGE": "P90D",
+    "PASSWORD_MINIMUM_LENGTH": 1,
+    "USERS": {
+        "Admin": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-08-17T08:20:19.8083316Z",
+            "PASSWORD": "18676af24fc5d29aaf93c438b3854a0530b16e1669024a1c7a77ba9879ad76c5beb96bd643429d9121a4377595074022bca947ba429ea992137c5b7f8cd60fcd",
+            "SALT": "3F+mYJIZ9hXS9alNmqfT8+fnwvuM1HXdFIopZ5wNak/+O+JrHzac83w0pr2B1rfaykYkpBIeTdN6LhFORZLiVw==",
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "Engineer": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-10-01T07:53:52.4680989Z",
+            "PASSWORD": "148792d4c202f285ee50416f8108991490875fc2959b2a03dc05d40120d81f3d8653c8d53f52b955692d12dec07334d053f84fc9c07b4e127064c55145042ef3",
+            "SALT": "yVPxrxTXY9S3ZRlF/056RD8oZvX0qI5XZd252P82po3o/Pd8HlXaUsHtmp74ucZxldLDi/d+nWcdYccV8QXSWA==",
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "Operator": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-08-17T08:20:48.7856891Z",
+            "PASSWORD": "c68d1b6be17f910dc9d59bde80865621eef88766308e0d03dc0e94657307179da014603e95da512cf8a5c255d2215f8360345b9005445520a87b4b79062d9bba",
+            "SALT": "Qt2uQk2VLhEZxonVqwzWIpnrIkrcx7BmQctdOJtEPYY0OiQPk9HbWjJXwmn1IxrvFnZaGOTV7f32poLOYdO/Qg==",
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "Renan": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-08-17T15:53:00.2924321Z",
+            "PASSWORD": "16f045141377794fe2f4bb16a605efd9d09549229947bd4d90a26c8ce4f49e77b474000d4fc12ab4f19e23c0e55e94e45f589a61dc1320cca1585813b641f062",
+            "SALT": "2Xtx26NtFI2ZJxpD0jTkF/XiROwAsEfhCl1s7/EYnEI6MCuFJyVbEEKk74srTZWebCARWZ2vLx/VfYwEINvFrA==",
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "Thays": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-08-17T08:19:36.911927Z",
+            "PASSWORD": "fbf21e6d5ae8fda1951640632002c50f11d7ee32f7a1b46e65c35b9daab48c52b7110562fd490441eb6c5de529aec68405226dbcce51ae184fe38bd09e1710c7",
+            "SALT": "EpMzQUeWXTKvtijGeLTmvD4ARinZU0SXhT0ZzmVgZ57Ev0bfhpqBXIHydqROYMB5cJpwL0zZTykKUKJZBuWbzg==",
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "__SystemAdministrator": {
+            "ALGORITHM": 1,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "2026-05-25T13:43:26.2952312Z",
+            "PASSWORD": "bfc2aae2550260e5c0ae9b6e9827e5251dae9b54355c8c9a90b6f5549bcb6b0853ea58ed23d0d0c9e70bd0c505233ef2de91dea5d90a2a1b1d2c51dc881c529c",
+            "PASSWORD_HISTORY": [],
+            "SALT": "CnnoAVBrtbj3ohtsrHoVj6wvaCd+Nrj+godSqmAFssWTHxQo2gsI8YDwE8Uy23R6CVYHC26lkvnKAxaHlvR0Ng==",
+            "SECRET": {
+                "algorithm": 0,
+                "configuration": 0,
+                "iv": "",
+                "value": ""
+            },
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "__SystemGuest": {
+            "ALGORITHM": 0,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "1970-01-01T00:00:00Z",
+            "PASSWORD": "",
+            "PASSWORD_HISTORY": [],
+            "SALT": "",
+            "SECRET": {
+                "algorithm": 0,
+                "configuration": 0,
+                "iv": "",
+                "value": ""
+            },
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        },
+        "__SystemUser": {
+            "ALGORITHM": 0,
+            "ENABLED": true,
+            "LAST_PASSWORD_CHANGE": "1970-01-01T00:00:00Z",
+            "PASSWORD": "",
+            "PASSWORD_HISTORY": [],
+            "SALT": "",
+            "SECRET": {
+                "algorithm": 0,
+                "configuration": 0,
+                "iv": "",
+                "value": ""
+            },
+            "TWO_FACTOR_AUTHENTICATION_ENABLED": false
+        }
+    }
+}
